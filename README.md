@@ -1,6 +1,6 @@
 -- CONFIGURE AQUI
 local placeId = 109983668079237
-local jobId = "fe02a504-390c-4550-be28-d8e32b783c9e"
+local jobId = "4953bc94-8398-48fc-8222-3c6cbccbab64"
 
 -- SCRIPT
 local TeleportService = game:GetService("TeleportService")
